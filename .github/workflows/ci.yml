@@ -32,4 +32,4 @@ jobs:
           distribution: 'temurin'
 
       - name: Build with Maven
-        run: mvn spring-boot:run
+        run: mvn clean verify
