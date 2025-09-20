@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hello-world-api-service
+spec:
+  selector:
+    app: hello-world-api
+  type: NodePort
+  ports:
+    - protocol: TCP
+      port: 8080        # port inside the cluster
+      targetPort: 8080  # port your container exposes
+      nodePort: 30080   # port to access externally (optional)
